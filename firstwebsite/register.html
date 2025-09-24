@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      body {
+        background-image: url("image1.jpg");
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size: cover;
+      }
+    </style>
+</head>
+<body>
+    <form>
+      <div>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+      <h2>Register Here</h2>
+      <div style="border: 1px solid black; text-align: center; margin-top: 250; background: gray;color: black;">
+      <h3>please write your details to register</h3>
+      <label>First Name:</label>
+      <input type="text" placeholder="your first name" required />
+      <br />
+      <label>Last Name:</label>
+      <input type="text" placeholder="your last name" required />
+      <br />
+      <label for="email">Email:</label>
+      <input type="email" placeholder="your email" required />
+      <br />
+      <label for="phone">Phone Number:</label>
+      <input type="tel" placeholder="your phone number" required />
+      <br />
+      <input type="radio" name="Gender" />
+      <label>Male</label>
+      <input type="radio" name="Gender" />
+      <label>Female</label>
+      <input type="radio" name="Gender" />
+      <label>other</label>
+      <br />
+      <label>Date of birth</label>
+      <input type="date" required />
+      <br />
+      <label>Education Level:</label>
+      <select>
+        <option>No Diploma</option>
+        <option>High School</option>
+        <option>Intermediate</option>
+        <option>University</option>
+        <option>Master's</option>
+        <option>Doctorate</option>
+      </select>
+      <br />
+      <label>more description:</label>
+      <textarea placeholder="more details about you"></textarea>
+      <br />
+      <input type="submit" value="Submit" />
+      </div>
+    </form>
+    <footer>
+      <hr />
+      <p>&copy; 2025 Ehab Basbous</p>
+    </footer>
+</html>
